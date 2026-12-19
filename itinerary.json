@@ -1,6 +1,6 @@
 {
   "trip": {
-    "destination": "深圳（福永-梧桐山-大鹏-西涌）",
+    "destination": "深圳（福永-盐田/大梅沙-梧桐山）",
     "destinationEn": "Shenzhen · 2-Day Wutong Mountain & Dapeng",
     "dayCount": 2,
     "dateRange": {
@@ -8,17 +8,16 @@
       "end": "2026-12-20"
     },
     "travelers": "4人（林氏家居总部2人滴滴至福永，航盛电子2人；11:00 航盛电子集合）",
-    "style": "风光自然 / 特种兵 / 美食饕客 / 雨天速登速下",
-    "baseArea": "12/19 晚住盐田/大梅沙（两间双床房，150-250元/间；Day1 不去较场尾）",
-    "weather": "12/19 降温 + 小雨（用户提供）；日落约17:45，雨雾能见度低、石阶湿滑",
-    "budgetEstimate": "约 2000-2600 元（4人，不含购物）",
+    "style": "城市逛吃 / 风光自然 / 美食饕客 / 雨天灵活调整",
+    "baseArea": "12/19 晚住盐田/大梅沙（两间双床房 150-250/间）；Day1 深圳游玩、Day2 梧桐山",
+    "weather": "12/19 降温 + 小雨（用户提供）；12/20 出发前看最新预报（雨/雷暴则改室内备选）",
+    "budgetEstimate": "约 1800-2400 元（4人，不含购物）",
     "assumptions": [
-      "确认按 2026-12-19（周六）梧桐山、12-20（周日）深圳天文台两天一晚安排，非贵州行程",
+      "按最新调整：Day1（12/19 周六）深圳游玩，Day2（12/20 周日）梧桐山；原天文台从主行程移除（仅留作 Day2 雨天备选）",
       "11:00 在深圳航盛电子集合（林氏家居总部两人滴滴到福永），全程滴滴+地铁+步行，无自驾",
-      "Day 1 按用户要求不去较场尾：改住盐田/大梅沙片区（两间双床 150-250/间），放完行李直接去梧桐山",
-      "12/19 天气按用户提供：降温+小雨 → 取消山顶日落，16:10 前从鹏城第一峰下撤、18:00 前到莲塘；遇雷暴/大风则取消登山改室内",
-      "晚上改逛室内商场：盐田壹海城（12/19 周年巡游+19:00 BUS时光音乐会）或大梅沙8号仓（10:00-22:00）；盐港夜市仅作天气好时备选",
-      "天文台不预约内部，只走免费公共栈道（内部预约需每周一 10:00 抢号、周一闭馆）",
+      "Day1 以室内为主：大梅沙8号仓（10:00-22:00）+ 盐田壹海城（12/19 19:00 BUS时光音乐会）+ 雨停加海滨公园；晚住盐田/大梅沙两间双床 150-250/间",
+      "Day2 白天登梧桐山：08:40 退房存行李→09:00 滴滴→09:40 秀桐道开爬→12:00 前未登顶就折返→16:00 前肯定在山下；遇雷暴/大风取消改天文台公共栈道或8号仓",
+      "12/19 天气按用户提供为降温+小雨；12/20 天气以当天早上最新预报为准",
       "预算为估算（滴滴按 4 人平摊、民宿按 200 元/间），以当天下单价格为准"
     ]
   },
@@ -2056,7 +2055,7 @@
     },
     {
       "id": "warn-002",
-      "title": "降温+小雨：取消山顶日落，16:10 前必须从峰顶下撤",
+      "title": "Day 2 白天登山也要早下撤：12:00 前没登顶就原路折返",
       "severity": "high",
       "category": "other",
       "placeId": "place-002",
@@ -2067,12 +2066,12 @@
         "sz3-003",
         "sz3-006"
       ],
-      "detail": "12月中旬深圳日落约17:45，18:00后山里全黑；雨天雾大能见度可能不足5米、石阶湿滑，只靠手机手电很危险。本版计划不再等日落：16:10 前离开鹏城第一峰，18:00 前到莲塘地铁站；带 2-3 个头灯/手电。",
-      "mitigation": "14:00 前开爬；16:10 强制下撤；4人结伴走登云道；18:00 后不要还在山上"
+      "detail": "12月深圳17:45就天黑、18:00后山里全黑；即使第 2 天白天去，也要 09:40 前开爬，12:00 前登顶，13:50 前出山到莲塘。原计划日落不再安排，绝不留到天黑。",
+      "mitigation": "09:40 秀桐道开爬；12:00 未登顶就原地折返；13:50 前到莲塘地铁站；带手电备用"
     },
     {
       "id": "warn-003",
-      "title": "11点集合+放行李+雨天登山：14:00 前必须开爬",
+      "title": "Day 2 时间轴：08:40 退房存行李，09:00 前上车",
       "severity": "high",
       "category": "transport",
       "placeId": "place-013",
@@ -2082,8 +2081,8 @@
         "sz-004",
         "sz-005"
       ],
-      "detail": "改住盐田/大梅沙后：福永→酒店约1h（约60km），酒店→深外高中站约20分钟；午饭控制在1小时内，12:15前上车，13:30到酒店放行李，14:00前开始爬秀桐道。雨天山路湿滑更慢，14:30还没开爬就直接改走凌云道→小梧桐（梧桐阁）或取消登顶。",
-      "mitigation": "午饭≤1小时，12:15前出发；14:00前开爬；14:30未开爬就改走凌云道小梧桐，不硬赶大梧桐"
+      "detail": "酒店在大梅沙/盐田，到深外高中站约15km/20分钟；步行到登山口再20分钟。建议 08:00 吃早餐、08:40 退房并把行李寄存在酒店前台、09:00 滴滴出发、09:40 前开始爬秀桐道（正常2小时登顶）。",
+      "mitigation": "08:40 前退房存行李；09:00 前上车；09:40 前开爬；11:30 前没登顶就下撤"
     },
     {
       "id": "warn-004",
@@ -2103,74 +2102,17 @@
     },
     {
       "id": "warn-005",
-      "title": "天文台内部需预约，本次不预约只能走公共栈道",
-      "severity": "high",
-      "category": "reservation",
-      "placeId": "place-006",
-      "sourceIds": [
-        "sz-012",
-        "sz-013",
-        "sz-020",
-        "sz-021"
-      ],
-      "detail": "进天文台主楼/科普厅/天文楼/山顶观景台（非公共上段栈道）需「深圳天文」公众号预约：每周一10:00放一周名额，每天300人（上下午各150），周一闭馆；公共栈道免费、无需预约。",
-      "mitigation": "按无预约方案：09:45 到公共栈道，不进主楼；想预约下次提前蹲周一10:00"
-    },
-    {
-      "id": "warn-006",
-      "title": "公共栈道风大；雨天礁石线极滑，改原路/快艇",
+      "title": "盐田/大梅沙老店营业时间别跑空",
       "severity": "medium",
-      "category": "other",
-      "placeId": "place-007",
+      "category": "queue",
+      "placeId": "place-025",
       "sourceIds": [
-        "sz-013",
-        "sz-014",
-        "sz-018",
-        "sz-021"
+        "sz-031",
+        "sz3-011",
+        "sz-027"
       ],
-      "detail": "公共栈道不是无障碍散步，风大海边紫外线强（帽子容易吹走）；栈道底部到4号沙滩的礁石线需手脚并用、30-45分钟，穿拖鞋/高跟容易崴脚。若当天仍有小雨/风，礁石线会非常滑。",
-      "mitigation": "穿防滑运动鞋/徒步鞋；下雨或大风就走原路返回或坐快艇（50元/人），别硬走礁石线"
-    },
-    {
-      "id": "warn-007",
-      "title": "天文台接驳车12元/人，下行前先上厕所",
-      "severity": "medium",
-      "category": "transport",
-      "placeId": "place-008",
-      "sourceIds": [
-        "sz-014",
-        "sz-016",
-        "sz-019",
-        "sz-021"
-      ],
-      "detail": "从西涌P7/瑞幸咖啡到栈道入口：步行1.5-2km约30-40分钟，或坐接驳车12元/人（约5-10分钟）；栈道下行后没有厕所，山脚厕所收费排队。",
-      "mitigation": "9:25 到P7后买票坐接驳车上山，省体力；上山前先上厕所"
-    },
-    {
-      "id": "warn-008",
-      "title": "去天文台≠进西涌沙滩，下沙滩需另购票",
-      "severity": "medium",
-      "category": "price",
-      "placeId": "place-008",
-      "sourceIds": [
-        "sz-013"
-      ],
-      "detail": "天文台栈道/公共区域与西涌海滩票务分开；若下到西涌沙滩玩需按景区规则购票。",
-      "mitigation": "本次只走公共栈道+海岸线；想进沙滩再按现场购票"
-    },
-    {
-      "id": "warn-009",
-      "title": "大鹏周末易堵车；12月自驾无需预约通行",
-      "severity": "medium",
-      "category": "transport",
-      "placeId": "place-010",
-      "sourceIds": [
-        "sz-026",
-        "sz-032",
-        "sz2-013"
-      ],
-      "detail": "5.1-10.7周末/节假日自驾进大鹏半岛需在【深圳交警】预约通行（12月不需要）；周末11-17点盐坝高速易堵。本行程全程滴滴+地铁，不受自驾预约限制。",
-      "mitigation": "避开11-17点进出大鹏；滴滴提前10分钟叫车，回程错峰"
+      "detail": "麦记大排档 17:00-3:00；小满烧腊茶餐厅 10:30-22:30；山水肠粉 7:00-2:00；大梅沙早餐店早上开门。老店午市/晚市高峰可能排队，出发前确认。",
+      "mitigation": "Day1 晚餐去麦记（17:00后）/小满；Day2 早餐去山水肠粉；热门店提前打电话确认"
     },
     {
       "id": "warn-010",
@@ -2189,25 +2131,11 @@
       "mitigation": "优先大梅沙地铁站/海山站附近、近一周差评少的双床房；今晚下单两间150-250/间；整租公寓要确认卫生与退改"
     },
     {
-      "id": "warn-011",
-      "title": "大鹏老店排队+午休，别跑空",
-      "severity": "medium",
-      "category": "queue",
-      "placeId": "place-024",
-      "sourceIds": [
-        "sz-029",
-        "sz-033",
-        "sz-027"
-      ],
-      "detail": "鹏城饭馆11点前到才不用排队；大鹏所城“鹏城饭店”下午2点还在取号排队；部分老店有午休：骆记7:00-11:30/15:00-18:30、东安6:30-14:00/17:30-20:30、肥妈7:00-20:00。",
-      "mitigation": "Day 2 午餐11:20前到鹏城饭馆或改吃鹏安客家王（10:00-14:00）；早餐选骆记/肥妈按营业时间"
-    },
-    {
       "id": "warn-012",
       "title": "山顶/海边风大降温，海边22点后禁泳",
       "severity": "low",
       "category": "weather",
-      "placeId": "place-007",
+      "placeId": "place-002",
       "sourceIds": [
         "sz-010",
         "sz-014",
@@ -2219,7 +2147,7 @@
     },
     {
       "id": "warn-013",
-      "title": "商场/公园是弹性项，超时直接砍掉",
+      "title": "Day 1 商场/公园是弹性项：下雨就室内逛吃",
       "severity": "low",
       "category": "other",
       "placeId": "place-012",
@@ -2229,12 +2157,12 @@
         "sz3-015",
         "sz3-018"
       ],
-      "detail": "大梅沙8号仓营业10:00-22:00（室内外都能逛）；盐田壹海城12/19有周年巡游+19:00音乐会（室内）；大梅沙海滨公园免费。若15:40还没离开大鹏所城，就直接返程。",
-      "mitigation": "下雨优先室内壹海城/8号仓；时间够就逛海滨公园，不够就大鹏所城/较场尾逛完直接回福永"
+      "detail": "大梅沙8号仓营业10:00-22:00（室内外都能逛）；盐田壹海城12/19有周年巡游（15:00）+19:00音乐会（室内）；大梅沙海滨公园免费，雨停才去。",
+      "mitigation": "下雨就 8号仓+壹海城室内逛吃；雨停加上海滨栈道/海滨公园；想去15:00巡游就先壹海城再去8号仓"
     },
     {
       "id": "warn-014",
-      "title": "跨区滴滴很贵：福永↔大梅沙↔深外高中单程15-70km",
+      "title": "两天滴滴费估算：福永↔大梅沙↔深外高中约170km",
       "severity": "medium",
       "category": "transport",
       "placeId": "place-014",
@@ -2244,7 +2172,7 @@
         "sz-019",
         "sz3-011"
       ],
-      "detail": "本版路线：福永→大梅沙约60km、大梅沙→深外高中约15km、莲塘→大梅沙约20km、大梅沙→西涌约50km、西涌→大鹏所城约25km、大鹏→福永约70km，全天合计约240km；总滴滴约800-1000元，4人平摊约200-250元。",
+      "detail": "本版路线：Day1 福永→大梅沙约60km + 市内短途约10km；Day2 大梅沙→深外高中约15km、莲塘→大梅沙约20km、大梅沙→福永约70km；合计约170km，总滴滴约600-800元，4人平摊约150-200元。",
       "mitigation": "预算紧可用地铁8号线深外高中/莲塘/大梅沙+E11/M232公交到南澳/大鹏（25-35元/人）"
     },
     {
@@ -2305,10 +2233,10 @@
     {
       "id": "day-1",
       "dayNumber": 1,
-      "title": "福永集合 → 盐田/大梅沙放行李 → 梧桐山雨天速登速下 → 晚上逛壹海城/8号仓",
-      "summary": "11:00 航盛电子集合，福永吃饭→滴滴到盐田/大梅沙酒店放行李→直接去深外高中站·秀桐道→14:00前开爬→鹏城第一峰打卡（不看日落）→16:10强制下撤→18:00前到莲塘→晚餐+晚上逛室内商场（壹海城/8号仓）。",
-      "budgetEstimate": "餐300元+滴滴约550元+住宿400元≈1250元（4人）",
-      "backup": "若 14:30 还没开爬或雨势变大：改走凌云道→小梧桐（梧桐阁）短线，1-2小时登顶并原路/登云道下山；若雷暴/大风预警，直接取消登山，改去壹海城/8号仓室内逛吃。",
+      "title": "深圳游玩：大梅沙8号仓 → 海滨栈道 → 盐田壹海城（12/19 周年活动）",
+      "summary": "11:00 航盛电子集合，福永午饭后到大梅沙/盐田酒店放行李→下午大梅沙8号仓奥特莱斯（室内欧式街区+栖息图书馆）→雨小/雨停去大梅沙海滨公园/海滨栈道→盐田老店晚餐→19:00 壹海城 BUS时光音乐会→回酒店。",
+      "budgetEstimate": "餐300元+滴滴约200元+住宿400元≈900元（4人）",
+      "backup": "若想赶壹海城 15:00 生日巡游+巨型蛋糕派发：先壹海城、傍晚回 8 号仓，两地地铁8号线/打车约15分钟；雨停可加恩上湿地公园（海山站B口转山海专线）或灯塔图书馆；放晴可去盐港夜市（T117 仅周五六日 18:00-22:30，恶劣天气停运）。",
       "items": [
         {
           "id": "day-1-item-1",
@@ -2323,7 +2251,7 @@
           ],
           "notes": [
             "林氏家居总部两人滴滴至福永 11:00 到，航盛电子两人原地等",
-            "过夜行李集中放一处，酒店放完直接轻装上山"
+            "今天深圳游玩不上山，行李集中放酒店"
           ],
           "warningIds": [],
           "mapLinks": {
@@ -2346,10 +2274,10 @@
           "notes": [
             "鱼水围：焗鸡130/只、蒜蓉炒番薯叶30、萝卜焖鸭45，老广口味不辣",
             "备选：新世界/新宝茶餐厅烧味、金铭都早茶",
-            "午饭控制在1小时内，12:10前上车去酒店"
+            "12:10 前上车去酒店"
           ],
           "warningIds": [
-            "warn-003"
+            "warn-014"
           ],
           "mapLinks": {
             "amap": "https://uri.amap.com/search?keyword=%E9%B1%BC%E6%B0%B4%E5%9B%B4%E9%A4%90%E5%8E%85%EF%BC%88%E7%A6%8F%E6%B0%B8%E8%80%81%E5%B9%BF%E7%B2%A4%E8%8F%9C%EF%BC%89%20%E5%AE%9D%E5%AE%89%E5%8C%BA%E7%A6%8F%E6%B0%B8%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
@@ -2363,7 +2291,7 @@
           "placeId": "place-033",
           "duration": "1h05",
           "cost": "滴滴约140-180元",
-          "transportToNext": "滴滴→深外高中站C口（约15km，15-20分钟）",
+          "transportToNext": "步行/滴滴 10-15 分钟到 8 号仓",
           "sourceIds": [
             "sz3-011",
             "sz3-012",
@@ -2371,8 +2299,8 @@
           ],
           "notes": [
             "两间双床房 150-250/间，选大梅沙地铁站/海山站附近",
-            "放完行李只背轻装：水、雨衣、冲锋衣、头灯",
-            "前台问好退房时间和寄存行李"
+            "办好入住把行李放下，轻装去逛",
+            "前台问好明早退房/寄存行李"
           ],
           "warningIds": [
             "warn-010"
@@ -2384,8 +2312,232 @@
         },
         {
           "id": "day-1-item-4",
-          "timeBlock": "13:15-13:35",
-          "title": "滴滴到深外高中站C1/C2口",
+          "timeBlock": "13:15-13:45",
+          "title": "休整 + 步行/滴滴到大梅沙8号仓",
+          "placeId": "place-012",
+          "duration": "30min",
+          "cost": "步行0元 / 滴滴约10-15元",
+          "transportToNext": "进 8 号仓室内逛",
+          "sourceIds": [
+            "sz3-018"
+          ],
+          "notes": [
+            "8号仓就在大梅沙，海边童话感欧式街区",
+            "地铁2/8号线大梅沙站C口也到"
+          ],
+          "warningIds": [],
+          "mapLinks": {
+            "amap": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%A2%85%E6%B2%998%E5%8F%B7%E4%BB%93%E5%A5%A5%E7%89%B9%E8%8E%B1%E6%96%AF%20%E7%9B%90%E7%94%B0%E5%8C%BA%E7%8E%AF%E6%A2%85%E8%B7%AF1%E5%8F%B7%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
+            "baidu": "https://map.baidu.com/search/%E5%A4%A7%E6%A2%85%E6%B2%998%E5%8F%B7%E4%BB%93%E5%A5%A5%E7%89%B9%E8%8E%B1%E6%96%AF%20%E7%9B%90%E7%94%B0%E5%8C%BA%E7%8E%AF%E6%A2%85%E8%B7%AF1%E5%8F%B7%20%E6%B7%B1%E5%9C%B3"
+          }
+        },
+        {
+          "id": "day-1-item-5",
+          "timeBlock": "13:45-16:15",
+          "title": "大梅沙8号仓奥特莱斯（室内欧式街区）",
+          "placeId": "place-012",
+          "duration": "2h30",
+          "cost": "免费进场",
+          "transportToNext": "步行5分钟→大梅沙海滨公园",
+          "sourceIds": [
+            "sz3-018",
+            "sz2-014"
+          ],
+          "notes": [
+            "200+品牌常年折扣；欧式街区、彩虹阶梯、许愿树、小熊城堡出片",
+            "栖息图书馆（湖心岛白色建筑）、白日梦动物园（黑天鹅/绿头鸭/孔雀）",
+            "吃：泰茶茶、珠珑入水糖水、星巴克、必胜客、汉堡王",
+            "营业 10:00-22:00；周六 19:45 星海纪元水秀需买票（今晚去壹海城，可放弃）"
+          ],
+          "warningIds": [
+            "warn-013"
+          ],
+          "mapLinks": {
+            "amap": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%A2%85%E6%B2%998%E5%8F%B7%E4%BB%93%E5%A5%A5%E7%89%B9%E8%8E%B1%E6%96%AF%20%E7%9B%90%E7%94%B0%E5%8C%BA%E7%8E%AF%E6%A2%85%E8%B7%AF1%E5%8F%B7%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
+            "baidu": "https://map.baidu.com/search/%E5%A4%A7%E6%A2%85%E6%B2%998%E5%8F%B7%E4%BB%93%E5%A5%A5%E7%89%B9%E8%8E%B1%E6%96%AF%20%E7%9B%90%E7%94%B0%E5%8C%BA%E7%8E%AF%E6%A2%85%E8%B7%AF1%E5%8F%B7%20%E6%B7%B1%E5%9C%B3"
+          }
+        },
+        {
+          "id": "day-1-item-6",
+          "timeBlock": "16:15-17:15",
+          "title": "大梅沙海滨公园/海滨栈道（雨小/雨停才去）",
+          "placeId": "place-011",
+          "duration": "1h",
+          "cost": "免费",
+          "transportToNext": "滴滴→盐田晚餐（约10分钟）",
+          "sourceIds": [
+            "sz-032",
+            "sz2-014"
+          ],
+          "notes": [
+            "大梅沙海滨公园免费，8号仓步行5分钟",
+            "下雨就直接在 8 号仓多逛 1 小时",
+            "22:00 后海边禁止下海游泳"
+          ],
+          "warningIds": [
+            "warn-012"
+          ],
+          "mapLinks": {
+            "amap": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%A2%85%E6%B2%99%E6%B5%B7%E6%BB%A8%E5%85%AC%E5%9B%AD%20%E7%9B%90%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%A2%85%E6%B2%99%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
+            "baidu": "https://map.baidu.com/search/%E5%A4%A7%E6%A2%85%E6%B2%99%E6%B5%B7%E6%BB%A8%E5%85%AC%E5%9B%AD%20%E7%9B%90%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%A2%85%E6%B2%99%20%E6%B7%B1%E5%9C%B3"
+          }
+        },
+        {
+          "id": "day-1-item-7",
+          "timeBlock": "17:15-18:15",
+          "title": "晚餐：麦记大排档（盐田14年老店）/小满烧腊茶餐厅",
+          "placeId": "place-025",
+          "duration": "1h",
+          "cost": "人均40-60元",
+          "transportToNext": "地铁8号线/滴滴→盐田壹海城（约10-15分钟）",
+          "sourceIds": [
+            "sz-031"
+          ],
+          "notes": [
+            "麦记大排档（洪安围97号）三丝炒米粉，14年老店，17:00-3:00",
+            "备选小满烧腊茶餐厅（东和路46号，10:30-22:30）：烧鸭例牌/茄子牛肉饭",
+            "不下雨也可回 8 号仓内简单吃"
+          ],
+          "warningIds": [
+            "warn-005"
+          ],
+          "mapLinks": {
+            "amap": "https://uri.amap.com/search?keyword=%E9%BA%A6%E8%AE%B0%E5%A4%A7%E6%8E%92%E6%A1%A3%EF%BC%88%E7%9B%90%E7%94%B014%E5%B9%B4%E8%80%81%E5%BA%97%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B4%AA%E5%AE%89%E8%B7%AF%E6%B4%AA%E5%AE%89%E5%9B%B497%E5%8F%B7%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
+            "baidu": "https://map.baidu.com/search/%E9%BA%A6%E8%AE%B0%E5%A4%A7%E6%8E%92%E6%A1%A3%EF%BC%88%E7%9B%90%E7%94%B014%E5%B9%B4%E8%80%81%E5%BA%97%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B4%AA%E5%AE%89%E8%B7%AF%E6%B4%AA%E5%AE%89%E5%9B%B497%E5%8F%B7%20%E6%B7%B1%E5%9C%B3"
+          }
+        },
+        {
+          "id": "day-1-item-8",
+          "timeBlock": "18:15-18:45",
+          "title": "地铁8号线/滴滴到盐田壹海城（海山站A1口）",
+          "placeId": "place-036",
+          "duration": "30min",
+          "cost": "地铁2元/人 / 滴滴约15元",
+          "transportToNext": "进商场逛吃",
+          "sourceIds": [
+            "sz3-015",
+            "sz3-016",
+            "sz3-017"
+          ],
+          "notes": [
+            "地铁8号线海山站A1口直达，壹海城 ONE MALL 是室内主商场",
+            "商场外中央公园能看到大章鱼雕塑，步行5分钟到灯塔图书馆"
+          ],
+          "warningIds": [],
+          "mapLinks": {
+            "amap": "https://uri.amap.com/search?keyword=%E7%9B%90%E7%94%B0%E5%A3%B9%E6%B5%B7%E5%9F%8E%20ONE%20MALL%EF%BC%88%E6%B5%B7%E6%99%AF%E5%95%86%E5%9C%BA%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B5%B7%E6%99%AF%E4%BA%8C%E8%B7%AF1025%E5%8F%B7%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
+            "baidu": "https://map.baidu.com/search/%E7%9B%90%E7%94%B0%E5%A3%B9%E6%B5%B7%E5%9F%8E%20ONE%20MALL%EF%BC%88%E6%B5%B7%E6%99%AF%E5%95%86%E5%9C%BA%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B5%B7%E6%99%AF%E4%BA%8C%E8%B7%AF1025%E5%8F%B7%20%E6%B7%B1%E5%9C%B3"
+          }
+        },
+        {
+          "id": "day-1-item-9",
+          "timeBlock": "18:45-20:40",
+          "title": "盐田壹海城：19:00 BUS时光音乐会 + 室内逛吃打卡",
+          "placeId": "place-036",
+          "duration": "1h55",
+          "cost": "免费进场",
+          "transportToNext": "滴滴/地铁回大梅沙酒店（10-15分钟）",
+          "sourceIds": [
+            "sz3-015",
+            "sz3-016",
+            "sz3-017"
+          ],
+          "notes": [
+            "12/19 周六 8 周年活动：15:00 生日巡游+巨型蛋糕派发、19:00 BUS时光音乐会",
+            "打卡：彩虹旋转楼梯、顶楼观景露台（直面盐田港）、中央公园大章鱼、灯塔图书馆、1.7km海滨栈道",
+            "想再吃：客语盐焗鸡/四季椰林椰子鸡/意拉拉（不辣）；奶茶：喜茶/奈雪/霸王茶姬",
+            "盐港夜市是天气好才考虑的备选（T117 仅周五六日 18:00-22:30）"
+          ],
+          "warningIds": [
+            "warn-013",
+            "warn-015"
+          ],
+          "mapLinks": {
+            "amap": "https://uri.amap.com/search?keyword=%E7%9B%90%E7%94%B0%E5%A3%B9%E6%B5%B7%E5%9F%8E%20ONE%20MALL%EF%BC%88%E6%B5%B7%E6%99%AF%E5%95%86%E5%9C%BA%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B5%B7%E6%99%AF%E4%BA%8C%E8%B7%AF1025%E5%8F%B7%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
+            "baidu": "https://map.baidu.com/search/%E7%9B%90%E7%94%B0%E5%A3%B9%E6%B5%B7%E5%9F%8E%20ONE%20MALL%EF%BC%88%E6%B5%B7%E6%99%AF%E5%95%86%E5%9C%BA%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B5%B7%E6%99%AF%E4%BA%8C%E8%B7%AF1025%E5%8F%B7%20%E6%B7%B1%E5%9C%B3"
+          }
+        },
+        {
+          "id": "day-1-item-10",
+          "timeBlock": "20:40-21:10",
+          "title": "回大梅沙酒店休息",
+          "placeId": "place-033",
+          "duration": "30min",
+          "cost": "滴滴约15-25元",
+          "transportToNext": "次日 08:00 早餐",
+          "sourceIds": [
+            "sz3-011"
+          ],
+          "notes": [
+            "洗漱、给手机/充电宝充电",
+            "明早 08:40 退房、把行李寄存在酒店前台，再轻装去梧桐山"
+          ],
+          "warningIds": [],
+          "mapLinks": {
+            "amap": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%A2%85%E6%B2%99/%E7%9B%90%E7%94%B0%E4%BD%8F%E5%AE%BF%E5%8C%BA%EF%BC%88%E4%B8%A4%E9%97%B4%E5%8F%8C%E5%BA%8A%E6%88%BF%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%A2%85%E6%B2%99/%E6%B2%99%E5%A4%B4%E8%A7%92%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
+            "baidu": "https://map.baidu.com/search/%E5%A4%A7%E6%A2%85%E6%B2%99/%E7%9B%90%E7%94%B0%E4%BD%8F%E5%AE%BF%E5%8C%BA%EF%BC%88%E4%B8%A4%E9%97%B4%E5%8F%8C%E5%BA%8A%E6%88%BF%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%A2%85%E6%B2%99/%E6%B2%99%E5%A4%B4%E8%A7%92%20%E6%B7%B1%E5%9C%B3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "day-2",
+      "dayNumber": 2,
+      "title": "梧桐山：秀桐道登顶鹏城第一峰 → 登云道下山 → 返程",
+      "summary": "08:00 早餐→08:40 退房并把行李寄存在酒店前台→09:00 滴滴到深外高中站C1/C2口→09:40 秀桐道开爬→11:40 登顶鹏城第一峰→12:00 从好汉坡下撤→蝴蝶谷 10 元接驳车→登云道→13:50 到莲塘→回酒店取行李→午餐→15:20 分头返程。",
+      "budgetEstimate": "餐260元+滴滴约350元+接驳车40元≈650元（4人）",
+      "backup": "若雷暴/大风/大雨：取消爬山，改天文台公共栈道（无预约免费；雨天不走礁石线，原路返回）或大梅沙8号仓室内逛；若 12:00 还没登顶，就从好汉坡原地折返，别硬赶。",
+      "items": [
+        {
+          "id": "day-2-item-1",
+          "timeBlock": "08:00-08:40",
+          "title": "早餐：山水肠粉（盐田12年老店）/大梅沙普宁肠粉",
+          "placeId": "place-038",
+          "duration": "40min",
+          "cost": "人均15-30元",
+          "transportToNext": "回酒店退房+存行李",
+          "sourceIds": [
+            "sz-031",
+            "sz3-011"
+          ],
+          "notes": [
+            "山水肠粉：盐田沙头角海景二路，7:00-2:00，超级蛋肉肠粉",
+            "备选大梅沙普宁肠粉/香麦园罐罐面/现炸油条（宋彩道梅沙饭堂旁）",
+            "吃饱再上山，带好雨具/干衣/头灯"
+          ],
+          "warningIds": [],
+          "mapLinks": {
+            "amap": "https://uri.amap.com/search?keyword=%E5%B1%B1%E6%B0%B4%E8%82%A0%E7%B2%89%EF%BC%88%E7%9B%90%E7%94%B012%E5%B9%B4%E8%80%81%E5%AD%97%E5%8F%B7%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B5%B7%E6%99%AF%E4%BA%8C%E8%B7%AF%E6%B2%99%E5%A4%B4%E8%A7%92%E4%BF%9D%E7%A8%8E%E5%8C%BA31%E6%A0%8B1%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
+            "baidu": "https://map.baidu.com/search/%E5%B1%B1%E6%B0%B4%E8%82%A0%E7%B2%89%EF%BC%88%E7%9B%90%E7%94%B012%E5%B9%B4%E8%80%81%E5%AD%97%E5%8F%B7%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B5%B7%E6%99%AF%E4%BA%8C%E8%B7%AF%E6%B2%99%E5%A4%B4%E8%A7%92%E4%BF%9D%E7%A8%8E%E5%8C%BA31%E6%A0%8B1%20%E6%B7%B1%E5%9C%B3"
+          }
+        },
+        {
+          "id": "day-2-item-2",
+          "timeBlock": "08:40-09:00",
+          "title": "退房 + 行李寄存在酒店前台",
+          "placeId": "place-033",
+          "duration": "20min",
+          "cost": "—",
+          "transportToNext": "滴滴→深外高中站C1/C2口（约15km，15-20分钟）",
+          "sourceIds": [
+            "sz3-011"
+          ],
+          "notes": [
+            "行李别带上山，轻装：水、冲锋衣、雨衣、头灯、能量零食",
+            "和前台确认下午回来取行李的时间"
+          ],
+          "warningIds": [
+            "warn-003"
+          ],
+          "mapLinks": {
+            "amap": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%A2%85%E6%B2%99/%E7%9B%90%E7%94%B0%E4%BD%8F%E5%AE%BF%E5%8C%BA%EF%BC%88%E4%B8%A4%E9%97%B4%E5%8F%8C%E5%BA%8A%E6%88%BF%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%A2%85%E6%B2%99/%E6%B2%99%E5%A4%B4%E8%A7%92%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
+            "baidu": "https://map.baidu.com/search/%E5%A4%A7%E6%A2%85%E6%B2%99/%E7%9B%90%E7%94%B0%E4%BD%8F%E5%AE%BF%E5%8C%BA%EF%BC%88%E4%B8%A4%E9%97%B4%E5%8F%8C%E5%BA%8A%E6%88%BF%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%A2%85%E6%B2%99/%E6%B2%99%E5%A4%B4%E8%A7%92%20%E6%B7%B1%E5%9C%B3"
+          }
+        },
+        {
+          "id": "day-2-item-3",
+          "timeBlock": "09:00-09:20",
+          "title": "滴滴：大梅沙→深外高中站C1/C2口",
           "placeId": "place-013",
           "duration": "20min",
           "cost": "滴滴约30-40元",
@@ -2402,7 +2554,8 @@
             "从地铁口到登山口约20分钟"
           ],
           "warningIds": [
-            "warn-001"
+            "warn-001",
+            "warn-003"
           ],
           "mapLinks": {
             "amap": "https://uri.amap.com/search?keyword=%E6%B7%B1%E5%A4%96%E9%AB%98%E4%B8%AD%E5%9C%B0%E9%93%81%E7%AB%99%20C%20%E5%8F%A3%EF%BC%88%E7%A7%80%E6%A1%90%E9%81%93%E7%99%BB%E5%B1%B1%E5%8F%A3%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
@@ -2410,13 +2563,37 @@
           }
         },
         {
-          "id": "day-1-item-5",
-          "timeBlock": "13:55-16:00",
-          "title": "秀桐道登顶大梧桐（鹏城第一峰，雨天速登）",
+          "id": "day-2-item-4",
+          "timeBlock": "09:20-09:40",
+          "title": "按 P10 指示走到秀桐道登山口",
+          "placeId": "place-003",
+          "duration": "20min",
+          "cost": "—",
+          "transportToNext": "09:40 开始登山",
+          "sourceIds": [
+            "sz3-001",
+            "sz-007"
+          ],
+          "notes": [
+            "沿溪边/隧道口指示走，注意施工围挡",
+            "登山口有地图和厕所，先上一下"
+          ],
+          "warningIds": [
+            "warn-001"
+          ],
+          "mapLinks": {
+            "amap": "https://uri.amap.com/search?keyword=%E7%A7%80%E6%A1%90%E9%81%93%EF%BC%88%E4%B8%8A%E5%B1%B1%E6%8E%A8%E8%8D%90%E8%B7%AF%E7%BA%BF%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B7%B1%E5%A4%96%E9%AB%98%E4%B8%AD%E7%AB%99%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
+            "baidu": "https://map.baidu.com/search/%E7%A7%80%E6%A1%90%E9%81%93%EF%BC%88%E4%B8%8A%E5%B1%B1%E6%8E%A8%E8%8D%90%E8%B7%AF%E7%BA%BF%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B7%B1%E5%A4%96%E9%AB%98%E4%B8%AD%E7%AB%99%20%E6%B7%B1%E5%9C%B3"
+          }
+        },
+        {
+          "id": "day-2-item-5",
+          "timeBlock": "09:40-11:40",
+          "title": "秀桐道登顶大梧桐（鹏城第一峰）",
           "placeId": "place-003",
           "duration": "约2h",
           "cost": "免费",
-          "transportToNext": "登顶休整、打卡后 16:10 前下撤",
+          "transportToNext": "登顶打卡后 12:00 下撤",
           "sourceIds": [
             "sz-001",
             "sz-003",
@@ -2426,13 +2603,13 @@
             "sz3-003"
           ],
           "notes": [
-            "秀桐道最短最快：2.5-2.6km，持续爬坡石阶，雨天湿滑更慢",
+            "秀桐道最短最快：2.5-2.6km，持续爬坡石阶",
             "装备：速干衣+防风冲锋衣+防滑徒步鞋+帽子+1.5L水+能量零食",
-            "雨雾能见度可能不足5米，别追景、别逞强",
-            "14:30还没开爬就改走凌云道→小梧桐（梧桐阁）"
+            "雨雾天能见度可能不足5米，石阶湿滑放慢；别逞强",
+            "12:00 前没登顶就从原地/好汉坡折返"
           ],
           "warningIds": [
-            "warn-003",
+            "warn-002",
             "warn-004",
             "warn-016",
             "warn-017"
@@ -2443,13 +2620,13 @@
           }
         },
         {
-          "id": "day-1-item-6",
-          "timeBlock": "16:00-16:20",
-          "title": "鹏城第一峰打卡（取消日落，拍完即走）",
+          "id": "day-2-item-6",
+          "timeBlock": "11:40-12:00",
+          "title": "鹏城第一峰打卡（不追日落，拍完即走）",
           "placeId": "place-002",
           "duration": "20min",
           "cost": "免费",
-          "transportToNext": "16:10-16:20 强制开始下山",
+          "transportToNext": "12:00 开始下山",
           "sourceIds": [
             "sz-001",
             "sz-009",
@@ -2459,7 +2636,7 @@
           "notes": [
             "雾雨可能把“鹏城第一峰”石碑和城市全景吞没，心态放平",
             "山顶风巨大，别久留，拍完照立即下撤",
-            "16:10 强制下撤（本版不看日落）"
+            "本版是白天登山，16:10 前肯定在山下"
           ],
           "warningIds": [
             "warn-002",
@@ -2471,13 +2648,13 @@
           }
         },
         {
-          "id": "day-1-item-7",
-          "timeBlock": "16:20-18:00",
-          "title": "好汉坡→蝴蝶谷（10元接驳车）→登云道下山到莲塘",
+          "id": "day-2-item-7",
+          "timeBlock": "12:00-13:50",
+          "title": "好汉坡 → 蝴蝶谷（10元接驳车）→ 登云道 → 莲塘站",
           "placeId": "place-004",
-          "duration": "1h40",
+          "duration": "1h50",
           "cost": "免费；接驳车10元/人可选",
-          "transportToNext": "18:00 前到莲塘地铁站A口，滴滴回酒店",
+          "transportToNext": "13:50 到莲塘地铁站A口，滴滴回大梅沙酒店取行李",
           "sourceIds": [
             "sz-001",
             "sz-004",
@@ -2487,8 +2664,8 @@
           ],
           "notes": [
             "路线：峰顶→好汉坡广场→蝴蝶谷→10元接驳车到小梧桐→登云道→莲塘站A口",
-            "雨天石阶湿滑，下山放慢；蝴蝶谷坐接驳车省腿",
-            "4人结伴+头灯/手电，18:00前到地铁口；偶遇野猪远距离绕开"
+            "下山放慢，雨天石阶湿滑；蝴蝶谷坐接驳车省腿",
+            "4人结伴，走登云道；遇到野猪远距离绕开"
           ],
           "warningIds": [
             "warn-002",
@@ -2500,310 +2677,68 @@
           }
         },
         {
-          "id": "day-1-item-8",
-          "timeBlock": "18:00-19:00",
-          "title": "晚餐：麦记大排档（盐田14年老店）/小满烧腊茶餐厅",
-          "placeId": "place-025",
-          "duration": "1h",
-          "cost": "人均40-60元",
-          "transportToNext": "滴滴/地铁→壹海城或8号仓（10-15分钟）",
-          "sourceIds": [
-            "sz-031"
-          ],
-          "notes": [
-            "麦记大排档（洪安围97号）三丝炒米粉，14年老店，17:00-3:00",
-            "备选小满烧腊茶餐厅（东和路46号，10:30-22:30）烧鸭/茄子牛肉饭",
-            "吃完直接去逛商场，衣服湿的话先回酒店换衣再出门"
-          ],
-          "warningIds": [],
-          "mapLinks": {
-            "amap": "https://uri.amap.com/search?keyword=%E9%BA%A6%E8%AE%B0%E5%A4%A7%E6%8E%92%E6%A1%A3%EF%BC%88%E7%9B%90%E7%94%B014%E5%B9%B4%E8%80%81%E5%BA%97%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B4%AA%E5%AE%89%E8%B7%AF%E6%B4%AA%E5%AE%89%E5%9B%B497%E5%8F%B7%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
-            "baidu": "https://map.baidu.com/search/%E9%BA%A6%E8%AE%B0%E5%A4%A7%E6%8E%92%E6%A1%A3%EF%BC%88%E7%9B%90%E7%94%B014%E5%B9%B4%E8%80%81%E5%BA%97%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B4%AA%E5%AE%89%E8%B7%AF%E6%B4%AA%E5%AE%89%E5%9B%B497%E5%8F%B7%20%E6%B7%B1%E5%9C%B3"
-          }
-        },
-        {
-          "id": "day-1-item-9",
-          "timeBlock": "19:00-21:10",
-          "title": "晚上逛逛：盐田壹海城（室内海景Mall，12/19有周年活动）",
-          "placeId": "place-036",
-          "duration": "2h10",
-          "cost": "免费进场",
-          "transportToNext": "地铁8号线/滴滴回酒店（约10-15分钟）",
-          "sourceIds": [
-            "sz3-015",
-            "sz3-016",
-            "sz3-017"
-          ],
-          "notes": [
-            "12/19 周六周年活动：15:00 生日巡游+巨型蛋糕派发、19:00 BUS时光音乐会",
-            "地铁8号线海山站A1口；逛商场不怕下雨；费大厨/四季椰林/客语/八合里/太二/喜茶/奈雪等",
-            "备选：大梅沙8号仓（10:00-22:00，室内外欧式奥莱）",
-            "天气放晴才考虑盐港夜市（T117 仅五六日运营，恶劣天气停运）"
-          ],
-          "warningIds": [
-            "warn-015"
-          ],
-          "mapLinks": {
-            "amap": "https://uri.amap.com/search?keyword=%E7%9B%90%E7%94%B0%E5%A3%B9%E6%B5%B7%E5%9F%8E%20ONE%20MALL%EF%BC%88%E6%B5%B7%E6%99%AF%E5%95%86%E5%9C%BA%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B5%B7%E6%99%AF%E4%BA%8C%E8%B7%AF1025%E5%8F%B7%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
-            "baidu": "https://map.baidu.com/search/%E7%9B%90%E7%94%B0%E5%A3%B9%E6%B5%B7%E5%9F%8E%20ONE%20MALL%EF%BC%88%E6%B5%B7%E6%99%AF%E5%95%86%E5%9C%BA%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B5%B7%E6%99%AF%E4%BA%8C%E8%B7%AF1025%E5%8F%B7%20%E6%B7%B1%E5%9C%B3"
-          }
-        },
-        {
-          "id": "day-1-item-10",
-          "timeBlock": "21:10-21:40",
-          "title": "回大梅沙酒店休息",
+          "id": "day-2-item-8",
+          "timeBlock": "13:50-14:20",
+          "title": "滴滴回大梅沙酒店取行李",
           "placeId": "place-033",
           "duration": "30min",
-          "cost": "滴滴约15-25元",
-          "transportToNext": "次日 08:00 早餐",
+          "cost": "滴滴约40-50元",
+          "transportToNext": "步行/滴滴→盐田午餐",
           "sourceIds": [
             "sz3-011"
           ],
           "notes": [
-            "洗漱晾干雨衣/鞋子，给手机/头灯充电",
-            "定好次日闹钟，问清退房/寄存行李"
+            "莲塘→大梅沙约20km，20-30分钟",
+            "取行李、换干衣服，整理一下"
           ],
           "warningIds": [],
           "mapLinks": {
             "amap": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%A2%85%E6%B2%99/%E7%9B%90%E7%94%B0%E4%BD%8F%E5%AE%BF%E5%8C%BA%EF%BC%88%E4%B8%A4%E9%97%B4%E5%8F%8C%E5%BA%8A%E6%88%BF%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%A2%85%E6%B2%99/%E6%B2%99%E5%A4%B4%E8%A7%92%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
             "baidu": "https://map.baidu.com/search/%E5%A4%A7%E6%A2%85%E6%B2%99/%E7%9B%90%E7%94%B0%E4%BD%8F%E5%AE%BF%E5%8C%BA%EF%BC%88%E4%B8%A4%E9%97%B4%E5%8F%8C%E5%BA%8A%E6%88%BF%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%A2%85%E6%B2%99/%E6%B2%99%E5%A4%B4%E8%A7%92%20%E6%B7%B1%E5%9C%B3"
           }
-        }
-      ]
-    },
-    {
-      "id": "day-2",
-      "dayNumber": 2,
-      "title": "盐田/大梅沙早餐 → 天文台最美栈道 → 大鹏所城/较场尾 → 返程",
-      "summary": "早餐吃山水肠粉/大梅沙肠粉→滴滴到西涌P7→接驳车上山→天文台公共栈道（无预约）→雨天不走礁石线、原路/快艇回4号沙滩→大鹏老店午餐→大鹏所城+较场尾→分头回林氏总部/航盛电子。",
-      "budgetEstimate": "餐250元+滴滴约300元+接驳车48元≈600元（4人）",
-      "backup": "若仍有雨/风大：栈道走到顶后原路返回坐接驳车下山（不走礁石线）；下午改去市区方向大梅沙8号仓室内逛，或直接提前返程。",
-      "items": [
-        {
-          "id": "day-2-item-1",
-          "timeBlock": "08:00-08:45",
-          "title": "早餐：山水肠粉（盐田12年老店）/大梅沙普宁肠粉",
-          "placeId": "place-038",
-          "duration": "45min",
-          "cost": "人均15-30元",
-          "transportToNext": "滴滴→西涌4号沙滩（约50km，约1h）",
-          "sourceIds": [
-            "sz-031",
-            "sz3-011"
-          ],
-          "notes": [
-            "山水肠粉：盐田沙头角海景二路，7:00-2:00，超级蛋肉肠粉",
-            "备选大梅沙普宁肠粉/香麦园罐罐面/现炸油条（宋彩道梅沙饭堂旁）",
-            "退房时问清行李寄存，带好雨具和干衣"
-          ],
-          "warningIds": [],
-          "mapLinks": {
-            "amap": "https://uri.amap.com/search?keyword=%E5%B1%B1%E6%B0%B4%E8%82%A0%E7%B2%89%EF%BC%88%E7%9B%90%E7%94%B012%E5%B9%B4%E8%80%81%E5%AD%97%E5%8F%B7%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B5%B7%E6%99%AF%E4%BA%8C%E8%B7%AF%E6%B2%99%E5%A4%B4%E8%A7%92%E4%BF%9D%E7%A8%8E%E5%8C%BA31%E6%A0%8B1%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
-            "baidu": "https://map.baidu.com/search/%E5%B1%B1%E6%B0%B4%E8%82%A0%E7%B2%89%EF%BC%88%E7%9B%90%E7%94%B012%E5%B9%B4%E8%80%81%E5%AD%97%E5%8F%B7%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E6%B5%B7%E6%99%AF%E4%BA%8C%E8%B7%AF%E6%B2%99%E5%A4%B4%E8%A7%92%E4%BF%9D%E7%A8%8E%E5%8C%BA31%E6%A0%8B1%20%E6%B7%B1%E5%9C%B3"
-          }
         },
         {
-          "id": "day-2-item-2",
-          "timeBlock": "08:45-09:50",
-          "title": "滴滴：大梅沙→西涌4号沙滩/P7（瑞幸咖啡天文台店）",
-          "placeId": "place-008",
-          "duration": "1h05",
-          "cost": "滴滴约100-130元",
-          "transportToNext": "接驳车上山（12元/人）",
+          "id": "day-2-item-9",
+          "timeBlock": "14:20-15:20",
+          "title": "午餐：小满烧腊茶餐厅（盐田14年老店，清淡不辣）",
+          "placeId": "place-026",
+          "duration": "1h",
+          "cost": "人均40-60元",
+          "transportToNext": "滴滴返程（约1h15）",
           "sourceIds": [
-            "sz-014",
-            "sz-016",
-            "sz-019"
+            "sz-031"
           ],
           "notes": [
-            "导航“瑞幸咖啡（深圳天文台店）”或“西涌4号沙滩P7停车场”",
-            "先在山脚上厕所，栈道下行后没有厕所",
-            "周五六日/节假日大鹏方向可能缓行，预留10分钟"
-          ],
-          "warningIds": [
-            "warn-007"
-          ],
-          "mapLinks": {
-            "amap": "https://uri.amap.com/search?keyword=%E8%A5%BF%E6%B6%8C4%E5%8F%B7%E6%B2%99%E6%BB%A9/P7%EF%BC%88%E6%8E%A5%E9%A9%B3%E8%BD%A6%E7%82%B9%EF%BC%89%20%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E8%A5%BF%E6%B6%8C%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
-            "baidu": "https://map.baidu.com/search/%E8%A5%BF%E6%B6%8C4%E5%8F%B7%E6%B2%99%E6%BB%A9/P7%EF%BC%88%E6%8E%A5%E9%A9%B3%E8%BD%A6%E7%82%B9%EF%BC%89%20%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E8%A5%BF%E6%B6%8C%20%E6%B7%B1%E5%9C%B3"
-          }
-        },
-        {
-          "id": "day-2-item-3",
-          "timeBlock": "09:50-10:10",
-          "title": "景区接驳车上山（12元/人）",
-          "placeId": "place-008",
-          "duration": "20min",
-          "cost": "12元/人",
-          "transportToNext": "步行进公共栈道",
-          "sourceIds": [
-            "sz-014",
-            "sz-016",
-            "sz-021"
-          ],
-          "notes": [
-            "接驳车 12 元/人，约5-10分钟到栈道入口",
-            "也可步行上山1.5-2km约30-40分钟",
-            "天文台内部需预约，我们只走公共栈道"
+            "小满烧腊茶餐厅（东和路46号，10:30-22:30）：烧鸭例牌、茄子牛肉饭",
+            "也可在大梅沙8号仓内吃连锁简餐",
+            "错峰吃，吃完直接返程"
           ],
           "warningIds": [
             "warn-005"
           ],
           "mapLinks": {
-            "amap": "https://uri.amap.com/search?keyword=%E8%A5%BF%E6%B6%8C4%E5%8F%B7%E6%B2%99%E6%BB%A9/P7%EF%BC%88%E6%8E%A5%E9%A9%B3%E8%BD%A6%E7%82%B9%EF%BC%89%20%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E8%A5%BF%E6%B6%8C%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
-            "baidu": "https://map.baidu.com/search/%E8%A5%BF%E6%B6%8C4%E5%8F%B7%E6%B2%99%E6%BB%A9/P7%EF%BC%88%E6%8E%A5%E9%A9%B3%E8%BD%A6%E7%82%B9%EF%BC%89%20%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E8%A5%BF%E6%B6%8C%20%E6%B7%B1%E5%9C%B3"
+            "amap": "https://uri.amap.com/search?keyword=%E5%B0%8F%E6%BB%A1%E7%83%A7%E8%85%8A%E8%8C%B6%E9%A4%90%E5%8E%85%EF%BC%88%E7%9B%90%E7%94%B014%E5%B9%B4%E8%80%81%E5%BA%97%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E4%B8%9C%E5%92%8C%E8%B7%AF46%E5%8F%B7%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
+            "baidu": "https://map.baidu.com/search/%E5%B0%8F%E6%BB%A1%E7%83%A7%E8%85%8A%E8%8C%B6%E9%A4%90%E5%8E%85%EF%BC%88%E7%9B%90%E7%94%B014%E5%B9%B4%E8%80%81%E5%BA%97%EF%BC%89%20%E7%9B%90%E7%94%B0%E5%8C%BA%E4%B8%9C%E5%92%8C%E8%B7%AF46%E5%8F%B7%20%E6%B7%B1%E5%9C%B3"
           }
         },
         {
-          "id": "day-2-item-4",
-          "timeBlock": "10:10-11:40",
-          "title": "天文台公共栈道（无预约、免费）",
-          "placeId": "place-007",
-          "duration": "1h30",
-          "cost": "免费",
-          "transportToNext": "栈道底部→原路返回/礁石线/快艇",
-          "sourceIds": [
-            "sz-012",
-            "sz-013",
-            "sz-014",
-            "sz-018",
-            "sz-019"
-          ],
-          "notes": [
-            "Y形栈道：无预约走公共段，走到栈道底部/海边",
-            "进主楼、科普厅、山顶观景台需预约——本次不进",
-            "风大注意帽子，穿防滑鞋，不翻护栏不靠近崖边"
-          ],
-          "warningIds": [
-            "warn-006"
-          ],
-          "mapLinks": {
-            "amap": "https://uri.amap.com/search?keyword=%E5%A4%A9%E6%96%87%E5%8F%B0%E5%85%AC%E5%85%B1%E6%A0%88%E9%81%93%EF%BC%88%E6%9C%80%E7%BE%8E%E6%B5%B7%E5%B2%B8%E6%A0%88%E9%81%93%EF%BC%89%20%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E8%A5%BF%E6%B6%8C%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
-            "baidu": "https://map.baidu.com/search/%E5%A4%A9%E6%96%87%E5%8F%B0%E5%85%AC%E5%85%B1%E6%A0%88%E9%81%93%EF%BC%88%E6%9C%80%E7%BE%8E%E6%B5%B7%E5%B2%B8%E6%A0%88%E9%81%93%EF%BC%89%20%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E8%A5%BF%E6%B6%8C%20%E6%B7%B1%E5%9C%B3"
-          }
-        },
-        {
-          "id": "day-2-item-5",
-          "timeBlock": "11:40-12:30",
-          "title": "雨天不走礁石线：原路返回或快艇50元/人回4号沙滩",
-          "placeId": "place-007",
-          "duration": "50min",
-          "cost": "免费；快艇50元/人可选",
-          "transportToNext": "滴滴→大鹏所城（约25分钟）",
-          "sourceIds": [
-            "sz-014",
-            "sz-018",
-            "sz-019"
-          ],
-          "notes": [
-            "天晴可走礁石线30-45分钟回4号沙滩（手脚并用，需好鞋）",
-            "有雨/大风：原路返回到接驳点下山，或坐快艇50元/人",
-            "沿途补给站：烤肠/水/绿豆沙"
-          ],
-          "warningIds": [
-            "warn-006",
-            "warn-008"
-          ],
-          "mapLinks": {
-            "amap": "https://uri.amap.com/search?keyword=%E5%A4%A9%E6%96%87%E5%8F%B0%E5%85%AC%E5%85%B1%E6%A0%88%E9%81%93%EF%BC%88%E6%9C%80%E7%BE%8E%E6%B5%B7%E5%B2%B8%E6%A0%88%E9%81%93%EF%BC%89%20%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E8%A5%BF%E6%B6%8C%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
-            "baidu": "https://map.baidu.com/search/%E5%A4%A9%E6%96%87%E5%8F%B0%E5%85%AC%E5%85%B1%E6%A0%88%E9%81%93%EF%BC%88%E6%9C%80%E7%BE%8E%E6%B5%B7%E5%B2%B8%E6%A0%88%E9%81%93%EF%BC%89%20%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E8%A5%BF%E6%B6%8C%20%E6%B7%B1%E5%9C%B3"
-          }
-        },
-        {
-          "id": "day-2-item-6",
-          "timeBlock": "12:30-13:50",
-          "title": "大鹏老店午餐：鹏安客家王/鹏城饭馆/东昇酒楼（不点海鲜）",
-          "placeId": "place-020",
-          "duration": "1h20",
-          "cost": "人均50-80元",
-          "transportToNext": "步行/滴滴→大鹏所城",
-          "sourceIds": [
-            "sz-027",
-            "sz-028",
-            "sz-029"
-          ],
-          "notes": [
-            "鹏安客家王：咸鸡等客家菜，10:00-14:00，13:30前到更稳",
-            "备选鹏城饭馆（人均80，可避开鱼/吹筒仔点豆腐、菠萝飞饼、上汤桑叶）",
-            "东昇酒楼 7:00-21:00 全天，容错最高"
-          ],
-          "warningIds": [
-            "warn-011"
-          ],
-          "mapLinks": {
-            "amap": "https://uri.amap.com/search?keyword=%E9%B9%8F%E5%AE%89%E5%AE%A2%E5%AE%B6%E7%8E%8B%EF%BC%88%E5%A4%A7%E9%B9%8F21%E5%B9%B4%E8%80%81%E5%BA%97%EF%BC%89%20%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E8%BF%8E%E5%AE%BE%E5%8D%97%E8%B7%AF12-13%E5%8F%B7%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
-            "baidu": "https://map.baidu.com/search/%E9%B9%8F%E5%AE%89%E5%AE%A2%E5%AE%B6%E7%8E%8B%EF%BC%88%E5%A4%A7%E9%B9%8F21%E5%B9%B4%E8%80%81%E5%BA%97%EF%BC%89%20%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E8%BF%8E%E5%AE%BE%E5%8D%97%E8%B7%AF12-13%E5%8F%B7%20%E6%B7%B1%E5%9C%B3"
-          }
-        },
-        {
-          "id": "day-2-item-7",
-          "timeBlock": "13:50-15:30",
-          "title": "大鹏所城 + 较场尾（古城+海边拍照）",
-          "placeId": "place-009",
-          "duration": "1h40",
-          "cost": "免费",
-          "transportToNext": "滴滴→大梅沙/福永",
-          "sourceIds": [
-            "sz-026",
-            "sz-033",
-            "sz-035",
-            "sz2-012"
-          ],
-          "notes": [
-            "大鹏所城：600年明清古城，免费免预约，青石板古巷出片",
-            "步行10分钟到较场尾：彩色民宿街+海边（Day 2 才逛，Day 1 不去）",
-            "古城小吃：陈皮红豆沙、咸茶粿；15:40前离开"
-          ],
-          "warningIds": [],
-          "mapLinks": {
-            "amap": "https://uri.amap.com/search?keyword=%E5%A4%A7%E9%B9%8F%E6%89%80%E5%9F%8E%20%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E9%B9%8F%E5%9F%8E%E7%A4%BE%E5%8C%BA%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
-            "baidu": "https://map.baidu.com/search/%E5%A4%A7%E9%B9%8F%E6%89%80%E5%9F%8E%20%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E9%B9%8F%E5%9F%8E%E7%A4%BE%E5%8C%BA%20%E6%B7%B1%E5%9C%B3"
-          }
-        },
-        {
-          "id": "day-2-item-8",
-          "timeBlock": "15:30-16:30",
-          "title": "【弹性】大梅沙海滨公园（天晴才去，雨天跳过）",
-          "placeId": "place-011",
-          "duration": "1h",
-          "cost": "免费",
-          "transportToNext": "滴滴回福永（约1h15）",
-          "sourceIds": [
-            "sz-032",
-            "sz2-014"
-          ],
-          "notes": [
-            "大梅沙海滨公园免费，8号仓步行5分钟",
-            "下雨/时间紧就直接跳过",
-            "16:30前一定要上车返程"
-          ],
-          "warningIds": [
-            "warn-013"
-          ],
-          "mapLinks": {
-            "amap": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%A2%85%E6%B2%99%E6%B5%B7%E6%BB%A8%E5%85%AC%E5%9B%AD%20%E7%9B%90%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%A2%85%E6%B2%99%20%E6%B7%B1%E5%9C%B3&city=%E6%B7%B1%E5%9C%B3&view=map",
-            "baidu": "https://map.baidu.com/search/%E5%A4%A7%E6%A2%85%E6%B2%99%E6%B5%B7%E6%BB%A8%E5%85%AC%E5%9B%AD%20%E7%9B%90%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%A2%85%E6%B2%99%20%E6%B7%B1%E5%9C%B3"
-          }
-        },
-        {
-          "id": "day-2-item-9",
-          "timeBlock": "16:30-18:10",
+          "id": "day-2-item-10",
+          "timeBlock": "15:20-17:00",
           "title": "返程：两位回林氏家居总部，两位回深圳航盛电子",
           "placeId": "place-001",
           "duration": "1h40",
-          "cost": "滴滴约220-280元/车",
+          "cost": "分两路滴滴合计约400-500元（或地铁约25元/人）",
           "transportToNext": "到家",
           "sourceIds": [
             "sz-019",
             "sz-032"
           ],
           "notes": [
-            "分两路滴滴：林氏家居总部/航盛电子，约1h30-2h",
-            "越早出发越不堵；也可E11到莲塘口岸换地铁2/8→11号线（约2h30，约25元/人）",
-            "确认行李、充电宝、水杯落点"
+            "分两路滴滴：林氏家居总部/航盛电子，约1h20-1h40",
+            "越早出发越不堵；预算紧可地铁8号线→2/8号线→11号线，约2h/25元",
+            "确认行李、充电宝、水杯、伞落点"
           ],
           "warningIds": [
-            "warn-009",
             "warn-014"
           ],
           "mapLinks": {
